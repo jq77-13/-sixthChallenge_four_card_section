@@ -5,41 +5,59 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
   
   <title>Frontend Mentor | Four card feature section</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
 </head>
 <body>
-  
-  Reliable, efficient delivery
-  Powered by Technology
-
-  Our Artificial Intelligence powered tools use millions of project data points 
-  to ensure that your project is successful
-
-  Supervisor
-  Monitors activity to identify project roadblocks
-
-  Team Builder
-  Scans our talent network to create the optimal team for your project
-
-  Karma
-  Regularly evaluates our talent to ensure quality
-
-  Calculator
-  Uses data from past projects to provide better delivery estimates
-
-  
-  <footer>
-    <p class="attribution">
-      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-      Coded by <a href="#">Your Name Here</a>.
-    </p>
-  </footer>
+  <main>
+    <div class="text-container">
+      <h1>Reliable, efficient delivery</h1>
+      <h2>Powered by Technology</h2>
+      <p>
+        Our Artificial Intelligence powered tools use millions of project data points
+        to ensure that your project is successful
+      </p>  
+    </div>
+    <div class="flex-container">
+      <div class="column">
+        <div class="card card-container1">
+          <div>Supervisor</div>
+          <p>Monitors activity to identify project roadblocks</p>
+          <picture>
+            <img src="images/icon-supervisor.svg" alt="this is a supervisor">
+          </picture>
+        </div>
+      </div>
+      <div class="column">
+        <div class="card card-container2">
+          <div>Team Builder</div>
+          <p>Scans our talent network to create the optimal team for your project</p>
+          <picture>
+            <img src="images/icon-team-builder.svg" alt="this is a Team Builder">
+          </picture>
+        </div>
+        <br>
+        <br>
+        <div class="card card-container3">
+          <div>Karma</div>
+          <p>Regularly evaluates our talent to ensure quality</p>
+          <picture>
+            <img src="images/icon-karma.svg" alt="this is a Karma">
+          </picture>
+        </div>
+      </div>
+      <div class="column">
+        <div class="card card-container4">
+          <div>Calculator</div>
+          <p>Uses data from past projects to provide better delivery estimates</p>
+          <picture>
+            <img src="images/icon-calculator.svg" alt="this is a Calculator">
+          </picture>
+        </div>
+      </div>
+    </div>
+  </main>
 </body>
 </html>

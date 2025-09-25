@@ -1,0 +1,141 @@
+/* alternative method */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  --Red: hsl(0, 78%, 62%);
+  --Cyan: hsl(180, 62%, 55%);
+  --Orange: hsl(34, 97%, 64%);
+  --Blue: hsl(212, 86%, 64%);
+  --Grey500: hsl(234, 12%, 34%);
+  --Grey400: hsl(212, 6%, 44%);
+  --White: hsl(0, 0%, 100%);
+
+  --FontPrimary: 'Montserrat', sans-serif;
+  --FontSecondary: 'Fraunces', serif;
+  --FontTertiary: 'Poppins', serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--White);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.text-container {
+  text-align: center;
+  max-width: 504px;
+  margin: auto;
+}
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1212px;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.column {
+  flex: 25%;
+  max-width: 100%;
+  padding: 0px 15px;
+}
+
+h1 {
+  font-family: var(--FontTertiary);
+  font-weight: 300;
+  color: var(--Grey400);
+  font-size: 36px;
+}
+
+h2 {
+  font-family: var(--FontTertiary);
+  font-weight: 600;  
+  color: var(--Grey500);
+  font-size: 36px;
+}
+
+.text-container p {
+  padding-top: 20px;
+  padding-bottom: 80px;
+  font-family: var(--FontTertiary);
+  font-size: 15px;
+  color: var(--Grey500);
+}
+
+.card {
+  border-radius: 4px;
+  box-shadow: 0px 25px 25px 0px rgba(0, 0, 0, 0.1);
+  padding-left: 30px;
+  padding-top: 25px;
+  padding-right: 30px;
+}
+
+.card-container1 {
+  border-top: 6px solid var(--Cyan);
+}
+
+.card-container2 {
+  border-top: 6px solid var(--Red);
+}
+
+.card-container3 {
+  border-top: 6px solid var(--Orange);
+}
+
+.card-container4 {
+  border-top: 6px solid var(--Blue);
+}
+
+.card > div {
+  font-family: var(--FontTertiary);
+  font-weight: 600;  
+  color: var(--Grey500);
+  font-size: 22px;
+}
+
+.card > p {
+  padding-top: 10px;
+  padding-bottom: 30px;
+  font-family: var(--FontTertiary);
+  font-size: 15px;
+  color: var(--Grey400);
+}
+
+.card picture img {
+  display: block;       /* 讓 img 變成 block */
+  margin-left: auto;    /* 推到右邊 */
+  padding-bottom: 40px;
+}
+
+@media (max-width: 736px) {
+  .text-container {
+    text-align: center;
+    max-width: 298px;
+  }
+ 
+  h1, h2 {
+    font-size: 24px;
+  }
+
+  .text-container p {
+    font-size: 14px;
+    padding-bottom: 40px;
+  }
+
+  .column {
+  flex: 100%;
+  max-width: 100%;
+  padding: 15px 15px;
+}
+}
